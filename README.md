@@ -22,11 +22,9 @@
 - 📊 **[sysmon](https://github.com/Lightcode-Dev/sysmon)**: a Linux based system monitor written in C (currently adding NVIDIA GPU support)
 - install sysmon from source or from the Arch user repository as sysmon-tui (Not related to the other sysmon packages currently on the aur)
 - 💬 **[matrix-tui](https://github.com/Lightcode-Dev/matrix-tui)**: an open-source terminal user interface client for Matrix written in Rust
-- 🎨 **[kitty-theme-select](https://github.com/Lightcode-Dev/kitty-theme-select)**: an interactive terminal script for customizing Kitty
-- 🖥️ A from-scratch **Hyprland** desktop, configured in Lua
-- 📡 A custom **Arch Linux router**
 - 📡 OpenWrt port for the [TP-Link Archer C5400X](https://www.tp-link.com/ca/home-networking/wifi-router/archer-c5400x/) (making some real progress recently!)
 - 🐧 Building and tuning custom Linux kernels (e.g., compiling with `CONFIG_RUST=y` and `march=native` CPU optimizations)
+- 🐧 Building my own custom hyprland desktop
 
 ## 🏠 Homelab Infra
 
