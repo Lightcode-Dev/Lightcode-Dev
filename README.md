@@ -19,7 +19,7 @@
 ## 🔭 What I'm working on
 
 - 🦀 **[weyes](https://github.com/Lightcode-Dev/weyes)**: an xeyes clone written in Rust, with Wayland and X11 support on Linux
-- 📊 **[sysmon](https://github.com/Lightcode-Dev/sysmon)**: a Linux-based system monitor written in C (Nvidia support, history graphs, and 32 bit support added recently! AMD Support is up Next)
+- 📊 **[sysmon](https://github.com/Lightcode-Dev/sysmon)**: a Linux-based system monitor written in C90 ;)
   - Install from source or from the Arch User Repository as `sysmon-tui` (not related to the other `sysmon` packages currently on the AUR)
 - 💬 **[ferrix](https://github.com/Lightcode-Dev/ferrix)**: an open-source terminal Matrix client written in Rust with Ratatui, featuring E2EE (`vodozemac`) and OAuth2/MAS login support
 - 📡 OpenWrt port for the TP-Link Archer C5400X
