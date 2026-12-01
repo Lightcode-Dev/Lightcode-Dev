@@ -19,12 +19,10 @@
 ## 🔭 What I'm working on
 
 - 🦀 **[weyes](https://github.com/Lightcode-Dev/weyes)**: an xeyes clone written in Rust, with Wayland and X11 support on Linux
-- 📊 **[sysmon](https://github.com/Lightcode-Dev/sysmon)**: a Linux based system monitor written in C (currently adding NVIDIA GPU support)
-- install sysmon from source or from the Arch user repository as sysmon-tui (Not related to the other sysmon packages currently on the aur)
-- 💬 **[matrix-tui](https://github.com/Lightcode-Dev/matrix-tui)**: an open-source terminal user interface client for Matrix written in Rust
-- 📡 OpenWrt port for the [TP-Link Archer C5400X](https://www.tp-link.com/ca/home-networking/wifi-router/archer-c5400x/) (making some real progress recently!)
-- 🐧 Building and tuning custom Linux kernels (e.g., compiling with `CONFIG_RUST=y` and `march=native` CPU optimizations)
-- 🐧 Building my own custom hyprland desktop
+- 📊 **[sysmon](https://github.com/Lightcode-Dev/sysmon)**: a Linux-based system monitor written in C (Nvidia support, history graphs, and 32 bit support added recently! AMD Support is up Next)
+  - Install from source or from the Arch User Repository as `sysmon-tui` (not related to the other `sysmon` packages currently on the AUR)
+- 💬 **[ferrix](https://github.com/Lightcode-Dev/ferrix)**: an open-source terminal Matrix client written in Rust with Ratatui, featuring E2EE (`vodozemac`) and OAuth2/MAS login support
+- 📡 OpenWrt port for the TP-Link Archer C5400X (making some real progress recently!) 
 
 ## 🏠 Homelab Infra
 
@@ -36,8 +34,6 @@ I run my own self-hosted setup and treat it as a place to learn new skills and g
 - **Media:** Icecast and MPD for music streaming over the internet, Jellyfin for self-hosted movies and shows
 - **Email:** Self-hosted Mailcow instance on my own domain with a score of 9.8/10 on [mail-tester.com](https://mail-tester.com/)
 - **Networking:** A custom Arch Linux router is in the works, with VLANs planned
-
-
 
 ## 🧰 Tools & Infrastructure
 
