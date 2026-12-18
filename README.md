@@ -24,17 +24,6 @@
 - 💬 **[ferrix](https://github.com/Lightcode-Dev/ferrix)**: an open-source terminal Matrix client written in Rust with Ratatui, featuring E2EE (`vodozemac`) and OAuth2/MAS login support
 - 📡 OpenWrt port for the TP-Link Archer C5400X
 
-## 🏠 Homelab Infra
-
-I run my own self-hosted setup and treat it as a place to learn new skills and gain knowledge.
-
-- **Virtualisation:** Multi-node Proxmox cluster hosting my VMs and LXC containers
-- **Edge:** Caddy is the public-facing reverse proxy for my services and handles TLS. I also maintain the `caddy-crowdsec-git` package on the AUR for WAF/AppSec integration!
-- **Back ends:** Apache, Anubis
-- **Media:** Icecast and MPD for music streaming over the internet, Jellyfin for self-hosted movies and shows
-- **Email:** Self-hosted Mailcow instance on my own domain with a score of 9.8/10 on [mail-tester.com](https://mail-tester.com/)
-- **Networking:** A custom Arch Linux router is in the works, with VLANs planned
-
 ## 🧰 Tools & Infrastructure
 
 | Category | Stack |
