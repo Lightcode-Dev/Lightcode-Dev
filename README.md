@@ -50,7 +50,18 @@
 - **Web:** [bigland.cc](https://bigland.cc) (Check out my subarctic landscape photography!)
 - **Email:** dev@bigland.cc
 - Open an issue on any of my repos, or start a discussion. Happy to chat.
+<h2 align="center">🐍 Contribution Snake</h2>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Lightcode-Dev/Lightcode-Dev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Lightcode-Dev/Lightcode-Dev/output/github-snake.svg" />
+    <img alt="Snake animation eating my GitHub contributions"
+      src="https://raw.githubusercontent.com/Lightcode-Dev/Lightcode-Dev/output/github-snake.svg" />
+  </picture>
+</p>
 ---
 
 <p align="center">
