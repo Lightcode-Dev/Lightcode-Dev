@@ -6,7 +6,7 @@
 <h1 align="center">Lightcode-Dev</h1>
 
 <p align="center">
-  Programming · Mathematics · Computer Science
+  Programming · Mathematics · Computer Science · Photograhy
 </p>
 
 <p align="center">
