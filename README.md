@@ -30,11 +30,8 @@ I enjoy exploring everything from binary mathematics and machine code to program
 
 Much of my time is spent developing software, experimenting with ideas, reverse engineering hardware, and learning how things work at their most fundamental level.
 
-## Current interests & experiments
-
-- Binary and Fibonacci numeral systems
+## interests
 - Programming language design
-- Experimental character encoding
 - Computer architecture and digital logic
 - Low-level systems programming
 - Embedded Linux and firmware
