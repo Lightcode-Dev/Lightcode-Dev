@@ -62,7 +62,6 @@
       src="https://raw.githubusercontent.com/Lightcode-Dev/Lightcode-Dev/output/github-snake.svg" />
   </picture>
 </p>
----
 
 <p align="center">
   <sub>Built with Doom Emacs and too much coffee. ☕</sub>
