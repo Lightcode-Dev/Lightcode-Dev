@@ -54,8 +54,7 @@ I enjoy developing software for Linux, particularly applications that involve sy
 Outside of my public software projects, I'm exploring:
 
 - OpenWrt port development for the TP-Link Archer C5400X.
-- Programming language design and alternative numeral systems.
-- Experimental Fibonacci-based computing.
+- Programming language design
 - Firmware reverse engineering and hardware compatibility.
 - Linux system monitoring, security utilities, and infrastructure automation.
 
