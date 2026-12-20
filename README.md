@@ -107,7 +107,6 @@ My primary development environment is Arch Linux with Hyprland and Doom Emacs.
 
 I'm always interested in discussing programming, mathematics, Linux, computer science, and experimental computing.
 
-- **Website:** [bigland.cc](https://bigland.cc)
 - **Mastodon:** [@lightcode177@mastodon.social](https://mastodon.social/@lightcode177)
 - **Matrix:** [@admin:matrix.bigland.cc](https://matrix.to/#/@admin:matrix.bigland.cc)
 - **Email:** [dev@bigland.cc](mailto:dev@bigland.cc)
