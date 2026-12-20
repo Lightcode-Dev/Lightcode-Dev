@@ -67,7 +67,7 @@ My primary development environment is Arch Linux with Hyprland and Doom Emacs.
 | **Languages** | C, Rust, Python, Bash, Lua, Go |
 | **Operating Systems** | Arch Linux, Debian, Alpine Linux, OpenWrt |
 | **Development Tools** | Doom Emacs, Git, GCC, Clang, GDB |
-| **Build & Packaging** | GNU Make, Cargo, makepkg |
+| **Build & Packaging** | GNU Make, GCC, Cargo, makepkg |
 | **Desktop Environment** | Hyprland, KDE Plasma |
 | **Virtualization** | Proxmox VE, QEMU/KVM |
 | **Containers** | Docker, Docker Compose, LXC |
