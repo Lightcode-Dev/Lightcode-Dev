@@ -1,7 +1,12 @@
-<h1 align="center">Hi, I'm Nathan 👋</h1>
+ 
+<p align="center">
+  <img src="./banner.jpg" alt="Northern wilderness" width="100%" />
+</p>
+
+<h1 align="center">Lightcode-Dev</h1>
 
 <p align="center">
-  <em>Linux tinkerer. I like low-level things, tiling desktops, and building tools from scratch to learn how they work.</em>
+  Programming · Mathematics · Computer Science
 </p>
 
 <p align="center">
@@ -11,45 +16,78 @@
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
 </p>
 
 ---
 
-## 🔭 What I'm working on
+## About me
 
-- 🦀 **[weyes](https://github.com/Lightcode-Dev/weyes)**: an xeyes clone written in Rust, with Wayland and X11 support on Linux
-- 📊 **[sysmon](https://github.com/Lightcode-Dev/sysmon)**: a Linux-based system monitor written in C90 ;)
-  - Install from source or from the Arch User Repository as `sysmon-tui` (not related to the other `sysmon` packages currently on the AUR)
-- 💬 **[ferrix](https://github.com/Lightcode-Dev/ferrix)**: an open-source terminal Matrix client written in Rust with Ratatui, featuring E2EE (`vodozemac`) and OAuth2/MAS login support
-- 📡 OpenWrt port for the TP-Link Archer C5400X
+I'm Nathan, a programmer from Labrador, Canada, with a curiosity for mathematics, computer science, and the inner workings of computers.
 
-## 🧰 Tools & Infrastructure
+I enjoy exploring everything from binary mathematics and machine code to programming language design, Linux internals, and computer architecture.
 
-| Category | Stack |
+Much of my time is spent developing software, experimenting with ideas, reverse engineering hardware, and learning how things work at their most fundamental level.
+
+## Current interests & experiments
+
+- Binary and Fibonacci numeral systems
+- Programming language design
+- Experimental character encoding
+- Computer architecture and digital logic
+- Low-level systems programming
+- Embedded Linux and firmware
+- Networking and cybersecurity
+
+## Software & Development
+
+I enjoy developing software for Linux, particularly applications that involve systems programming, hardware interaction, and low-level computing.
+
+### Open-source projects
+
+- **[sysmon](https://github.com/Lightcode-Dev/sysmon)** — A Linux terminal system monitor written in C90, with an interest in performance, portability, and legacy hardware compatibility. Available on the AUR as [`sysmon-tui`](https://aur.archlinux.org/packages/sysmon-tui).
+
+- **[weyes](https://github.com/Lightcode-Dev/weyes)** — A Rust implementation of the classic xeyes application, supporting Wayland and X11.
+
+- **[ferrix](https://github.com/Lightcode-Dev/ferrix)** — A terminal-based Matrix client written in Rust using Ratatui, with end-to-end encryption and modern authentication support.
+
+### Experimental development
+
+Outside of my public software projects, I'm exploring:
+
+- OpenWrt port development for the TP-Link Archer C5400X.
+- Programming language design and alternative numeral systems.
+- Experimental Fibonacci-based computing.
+- Firmware reverse engineering and hardware compatibility.
+- Linux system monitoring, security utilities, and infrastructure automation.
+
+## Technical Environment & Toolkit
+
+My primary development environment is Arch Linux with Hyprland and Doom Emacs.
+
+| Category | Technologies |
 | :--- | :--- |
-| 💻 **Languages** | C, Rust, Lua, Python, Bash, Go |
-| 🛠️ **Environment** | Doom Emacs (Evil-mode), Kitty Terminal, Fish/Zsh, Starship |
-| 🐧 **OS & Virt** | Arch Linux (Daily), Proxmox VE (Multi-node), Debian LXC, Alpine Linux LXC |
-| 🎨 **Desktop Ricing** | Hyprland, KDE Plasma, Wallust, Eww |
-| 🐳 **Self-Hosted Infra** | Caddy + CrowdSec, Mailcow, Matrix Synapse, Home Assistant |
-| 📡 **Networking** | OpenWrt, NFS (systemd automounts), Icecast + MPD |
+| **Languages** | C, Rust, Python, Bash, Lua, Go |
+| **Operating Systems** | Arch Linux, Debian, Alpine Linux, OpenWrt |
+| **Development Tools** | Doom Emacs, Git, GCC, Clang, GDB |
+| **Build & Packaging** | GNU Make, Cargo, makepkg |
+| **Desktop Environment** | Hyprland, KDE Plasma |
+| **Virtualization** | Proxmox VE, QEMU/KVM |
+| **Containers** | Docker, Docker Compose, LXC |
+| **Reverse Engineering** | Ghidra, Binary Ninja, Binwalk, UART |
+| **Network Analysis** | Wireshark, Termshark, TShark, tcpdump, Scapy |
+| **Network Diagnostics** | iperf3, Netcat, Socat, iftop, dig, ss, MTR, traceroute, ping |
+| **Network Security** | Nmap, Nping, Zeek, Suricata |
+| **Security & Threat Detection** | CrowdSec, CrowdSec AppSec |
+| **Monitoring & Observability** | Prometheus, Grafana, Alertmanager, Uptime Kuma |
+| **Log Analysis** | lnav |
+| **Web & Reverse Proxy** | Caddy, Nginx |
+| **System Administration** | systemd, OpenSSH, GnuPG |
+| **Infrastructure** | Networking, self-hosting, automation, monitoring |
 
-## 🌱 Currently learning
+---
 
-- 🪟 **Wayland Internals:** Diving deep into Wayland protocols and client-compositor IPC for my custom Hyprland environment
-- 🔌 **Hardware Interfacing:** Tapping into UART serial consoles for bare-metal debugging and embedded firmware extraction
-- 🔬 **Reverse Engineering:** Using Ghidra for hardware hacking and dissecting router firmware
-- 🤖 **Local AI Automation:** Integrating Ollama local LLMs with Home Assistant for entirely offline smart home voice control
-- 📦 **Advanced Arch Packaging:** Mastering kernel configuration, `makepkg`, and building custom CPU-optimized native kernels
-
-## 📫 Get in touch
-
-- **GitHub:** [@Lightcode-Dev](https://github.com/Lightcode-Dev)
-- **Mastodon:** [@lightcode177@mastodon.social](https://mastodon.social/@lightcode177)
-- **Web:** [bigland.cc](https://bigland.cc) (Check out my subarctic landscape photography!)
-- **Email:** dev@bigland.cc
-- Open an issue on any of my repos, or start a discussion. Happy to chat.
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
@@ -63,6 +101,21 @@
   </picture>
 </p>
 
+---
+
+## Connect
+
+I'm always interested in discussing programming, mathematics, Linux, computer science, and experimental computing.
+
+- **Website:** [bigland.cc](https://bigland.cc)
+- **Mastodon:** [@lightcode177@mastodon.social](https://mastodon.social/@lightcode177)
+- **Matrix:** [@admin:matrix.bigland.cc](https://matrix.to/#/@admin:matrix.bigland.cc)
+- **Email:** [dev@bigland.cc](mailto:dev@bigland.cc)
+
+Feel free to explore my repositories, contribute, or start a discussion.
+
+---
+
 <p align="center">
-  <sub>Built with Doom Emacs and too much coffee. ☕</sub>
+  <sub>Built with Doom Emacs, curiosity, and too much coffee. ☕</sub>
 </p>
