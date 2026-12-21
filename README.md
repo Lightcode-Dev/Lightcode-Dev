@@ -36,6 +36,8 @@ Much of my time is spent developing software, experimenting with ideas, reverse 
 - Low-level systems programming
 - Embedded Linux and firmware
 - Networking and cybersecurity
+- Photography
+- War Games on [OverTheWire](https://overthewire.org/wargames/) — Linux security, privilege escalation, cryptography, binary exploitation and reverse engineering.
 
 ## Software & Development
 
